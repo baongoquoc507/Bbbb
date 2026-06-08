@@ -1,0 +1,6 @@
+{
+  "name": "Via X",
+  "description": "Trình duyệt siêu nhẹ Via X, nâng cấp chặn quảng cáo cực mạnh, hỗ trợ tiện ích UserScript, DNS bảo mật và giao diện kính trong suốt iOS cực đẹp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

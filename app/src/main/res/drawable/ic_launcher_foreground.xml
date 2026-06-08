@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shadow backdrop under shield -->
+    <path
+        android:fillColor="#15000000"
+        android:pathData="M32,27 L54,17 L76,27 L76,57 C76,75 54,88 54,88 C54,88 32,75 32,57 Z" />
+        
+    <!-- Main security shield shape -->
+    <path
+        android:strokeColor="#38BDF8"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#11162E"
+        android:pathData="M30,25 L54,15 L78,25 L78,55 C78,73 54,86 54,86 C54,86 30,73 30,55 Z" />
+
+    <!-- inner security core overlay glowing divider -->
+    <path
+        android:strokeColor="#818CF8"
+        android:strokeWidth="1.5"
+        android:pathData="M34,28.3 L54,20 L74,28.3" />
+
+    <!-- Majestic X typography inside security shield -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:pathData="M43,37 L65,59 M65,37 L43,59" />
+
+    <!-- Mini glossy notification dot bottom right -->
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M65,65 A4,4 0 1,1 57,65 A4,4 0 1,1 65,65" />
+</vector>
